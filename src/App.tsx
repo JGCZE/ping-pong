@@ -1,10 +1,14 @@
 import './App.css'
+import { PlayGround } from './components/PlayGround'
 
-const App = () => {
+const App = () => (
+  <div>
+    <h2 className='h-12'>
+      this is fucking awesome ping pong
+    </h2>
 
-  return (
-    <p className='text-red-400'>hello world</p>
-  )
-}
+    <PlayGround />
+  </div>
+)
 
 export default App
